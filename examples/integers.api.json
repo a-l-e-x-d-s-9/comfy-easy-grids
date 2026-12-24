@@ -1,0 +1,18 @@
+{
+  "1": {
+    "class_type": "AlexDS9 GridIntList",
+    "inputs": {
+      "index": 2,
+      "int_list": "10,20,30"
+    }
+  },
+  "2": {
+    "class_type": "PreviewAny",
+    "inputs": {
+      "source": [
+        "1",
+        0
+      ]
+    }
+  }
+}

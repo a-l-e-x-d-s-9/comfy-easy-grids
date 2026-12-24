@@ -43,7 +43,7 @@ class GridFloats:
     RETURN_TYPES = ("FLOAT","FLOAT_LIST","STRING_LIST")
     RETURN_NAMES = ("current value", "list", "list text")
     FUNCTION = "ReturnFloat"
-    CATEGORY = "EasyGrids"
+    CATEGORY = "AlexDS9/EasyGrids"
 
     def ReturnFloat( self, index: int, decimal_places: int, float1 : float, float2 : float, float3 : float, float4 : float, float5 : float, float6: float ) -> tuple[float, list[float], list[str]]:
         #TODO: probably a more pythonic way to do this
@@ -68,7 +68,7 @@ class GridFloatList:
     RETURN_TYPES = ("FLOAT","FLOAT_LIST","STRING_LIST")
     RETURN_NAMES = ("current value", "list", "list text")
     FUNCTION = "ParseAndReturnFloat"
-    CATEGORY = "EasyGrids"
+    CATEGORY = "AlexDS9/EasyGrids"
 
     def __init__(self):
         self.static_text = "" 
@@ -108,7 +108,7 @@ class GridInts:
     RETURN_TYPES = ("INT","INT_LIST","STRING_LIST")
     RETURN_NAMES = ("current value","list", "list text")
     FUNCTION = "ReturnInt"
-    CATEGORY = "EasyGrids"
+    CATEGORY = "AlexDS9/EasyGrids"
 
     def ReturnInt( self, index: int, int1 : int, int2 : int, int3 : int, int4 : int, int5 : int, int6: int )-> tuple[int, list[int], list[str]]:
         ret_list = [int1, int2, int3, int4, int5, int6]
@@ -131,7 +131,7 @@ class GridIntList:
     RETURN_TYPES = ("INT","INT_LIST","STRING_LIST")
     RETURN_NAMES = ("current value","list","list text")
     FUNCTION = "ParseAndReturnInt"
-    CATEGORY = "EasyGrids"
+    CATEGORY = "AlexDS9/EasyGrids"
 
     def __init__(self):
         self.static_text = "" 
@@ -171,7 +171,7 @@ class GridStrings:
     RETURN_TYPES = ("STRING","STRING_LIST")
     RETURN_NAMES = ("current value","list")
     FUNCTION = "ReturnString"
-    CATEGORY = "EasyGrids"
+    CATEGORY = "AlexDS9/EasyGrids"
 
     def ReturnString( self, index: int, string1 : str, string2 : str, string3 : str, string4 : str, string5 : str, string6: str ) -> tuple[str, list[str]]:
         ret_list = [string1, string2, string3, string4, string5, string6]
@@ -192,7 +192,7 @@ class GridStringList:
     RETURN_TYPES = ("STRING","STRING_LIST")
     RETURN_NAMES = ("current value","list")
     FUNCTION = "SplitAndReturnStrings"
-    CATEGORY = "EasyGrids"
+    CATEGORY = "AlexDS9/EasyGrids"
 
     def __init__(self):
         self.static_text = "" 
@@ -235,7 +235,7 @@ class GridLoras:
     RETURN_TYPES = ("MODEL","CLIP","STRING_LIST")
     RETURN_NAMES = ("current model","current clip","lora name list")
     FUNCTION = "ReturnLora"
-    CATEGORY = "EasyGrids"
+    CATEGORY = "AlexDS9/EasyGrids"
 
     def ReturnLora( self, index: int, model, clip, lora1 : str, lora2 : str, lora3 : str, lora4 : str, lora5 : str, lora6: str, strength_model: float, strength_clip: float):
         ret_list = [lora1, lora2, lora3, lora4, lora5, lora6]
@@ -279,7 +279,7 @@ class ImageGridCommander:
     RETURN_TYPES = ("INT","INT","INT","INT",)
     RETURN_NAMES = ("x_index", "y_index", "x_size", "y_size",)
     FUNCTION = "queue_batch"
-    CATEGORY = "EasyGrids"
+    CATEGORY = "AlexDS9/EasyGrids"
 
     def __init__(self):
         self.curr_x_index = 1
@@ -338,7 +338,7 @@ class TextConcatenator:
 
     RETURN_TYPES = ("STRING",)
     FUNCTION = "concat_text"
-    CATEGORY = "EasyGrids"
+    CATEGORY = "AlexDS9/EasyGrids"
 
     def concat_text( self, text_1, text_2, text_3, text_4 )-> tuple[str]:
         #simple as!
@@ -359,7 +359,7 @@ class FloatToText:
 
     RETURN_TYPES = ("STRING",)
     FUNCTION = "convert_to_str"
-    CATEGORY = "EasyGrids"
+    CATEGORY = "AlexDS9/EasyGrids"
 
     def convert_to_str(self, float_input : float, decimal_places : int) -> tuple[str]:
         # if this doesn't work, blame Copilot
@@ -373,7 +373,7 @@ class IntToText:
 
     RETURN_TYPES = ("STRING",)
     FUNCTION = "convert_to_str"
-    CATEGORY = "EasyGrids"
+    CATEGORY = "AlexDS9/EasyGrids"
 
     def convert_to_str(self, int_input : int) -> tuple[str]:
         return (str(int_input),)
@@ -659,31 +659,31 @@ class SaveImageGrid:
 
 
 NODE_CLASS_MAPPINGS = {
-    "ImageGridCommander": ImageGridCommander,
-    "GridFloats": GridFloats,
-    "GridFloatList": GridFloatList,
-    "GridInts": GridInts,
-    "GridIntList": GridIntList,
-    "GridStrings": GridStrings,
-    "GridStringList": GridStringList,
-    "GridLoras": GridLoras,
-    "TextConcatenator": TextConcatenator,
-    "FloatToText": FloatToText,
-    "IntToText": IntToText,
-    "SaveImageGrid": SaveImageGrid,
+    "AlexDS9 ImageGridCommander": ImageGridCommander,
+    "AlexDS9 GridFloats": GridFloats,
+    "AlexDS9 GridFloatList": GridFloatList,
+    "AlexDS9 GridInts": GridInts,
+    "AlexDS9 GridIntList": GridIntList,
+    "AlexDS9 GridStrings": GridStrings,
+    "AlexDS9 GridStringList": GridStringList,
+    "AlexDS9 GridLoras": GridLoras,
+    "AlexDS9 TextConcatenator": TextConcatenator,
+    "AlexDS9 FloatToText": FloatToText,
+    "AlexDS9 IntToText": IntToText,
+    "AlexDS9 SaveImageGrid": SaveImageGrid,
 }
 
 NODE_DISPLAY_NAME_MAPPINGS = {
-    "ImageGridCommander": "Create Image Grid",
-    "GridFloats" : "Float List",
-    "GridFloatList": "Float List fom Text Field",
-    "GridInts": "Int List",
-    "GridIntList": "Int List from Text Field",
-    "GridStrings": "String List",
-    "GridStringList": "String List from Text Field",
-    "GridLoras": "Lora List",
-    "TextConcatenator": "Text Concatenator",
-    "FloatToText": "Float to Text",
-    "IntToText": "Int to Text",
-    "SaveImageGrid": "Save Image Grid",
+    "AlexDS9 ImageGridCommander": "AlexDS9 Create Image Grid",
+    "AlexDS9 GridFloats": "AlexDS9 Float List",
+    "AlexDS9 GridFloatList": "AlexDS9 Float List from Text Field",
+    "AlexDS9 GridInts": "AlexDS9 Int List",
+    "AlexDS9 GridIntList": "AlexDS9 Int List from Text Field",
+    "AlexDS9 GridStrings": "AlexDS9 String List",
+    "AlexDS9 GridStringList": "AlexDS9 String List from Text Field",
+    "AlexDS9 GridLoras": "AlexDS9 Lora List",
+    "AlexDS9 TextConcatenator": "AlexDS9 Text Concatenator",
+    "AlexDS9 FloatToText": "AlexDS9 Float to Text",
+    "AlexDS9 IntToText": "AlexDS9 Int to Text",
+    "AlexDS9 SaveImageGrid": "AlexDS9 Save Image Grid",
 }

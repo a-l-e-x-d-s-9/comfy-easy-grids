@@ -1,4 +1,15 @@
-# Easy Grids for ComfyUI
+# Easy Grids for ComfyUI (AlexDS9)
+
+**Manager package** `alexds9-easy-grids` · [License (MIT)](LICENSE)
+
+The [example API prompt](examples/integers.api.json) previews the second value of a list without loading a model.
+
+This independently maintained MIT fork of [shockz0rz/comfy-easy-grids](https://github.com/shockz0rz/comfy-easy-grids) uses its own node IDs, frontend extension names and HTTP routes. Search for **AlexDS9** in the node menu.
+
+### Moving existing workflows
+
+Export older workflows as JSON, including any examples embedded in PNG files. From this package directory run `python migrate_workflow.py original.json converted.json`. Load the new file and verify widget values before queuing. This converts matching UI nodes, nested subgraphs and API prompts and refuses to overwrite existing files. Keep the old package installed until you have converted the workflows you need.
+
 
 A set of custom nodes for creating image grids, sequences, and batches in [ComfyUI](https://github.com/comfyanonymous/ComfyUI).
 
@@ -24,7 +35,7 @@ A set of custom nodes for creating image grids, sequences, and batches in [Comfy
 
 ## How To Use
 
-All nodes installed by this extension will be under "EasyGrids" in the Add Nodes menu.
+All nodes installed by this extension will be under "AlexDS9/EasyGrids" in the Add Nodes menu.
 
 1. Create a "Create Image Grid" node and a "Save Image Grid" node. 
 2. Attach the x_size and y_size outputs of Create Image Grid to the matching inputs on Save Image Grid.[^1]  
@@ -40,10 +51,10 @@ All nodes installed by this extension will be under "EasyGrids" in the Add Nodes
 
 ```
 cd <ComfyUI repo>/custom_nodes
-git clone https://github.com/shockz0rz/comfy-easy-grids.git
+git clone https://github.com/a-l-e-x-d-s-9/comfy-easy-grids.git
 ```
 
-I don't believe there are any additional dependencies beyond what's already installed with ComfyUI; please let me know if I'm wrong about that!
+Install the Python dependencies with `python -m pip install -r requirements.txt` in your ComfyUI environment.
 
 ## Known Issues
 

@@ -1,0 +1,16 @@
+[project]
+name = "alexds9-easy-grids"
+version = "1.0.0"
+description = "Build labeled image grids, iterate parameter lists and save PNG, JPEG and WebP grids with metadata."
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [{ name = "alexds9" }]
+license = { file = "LICENSE" }
+dependencies = ["Pillow", "numpy", "piexif", "aiohttp"]
+
+[project.urls]
+Repository = "https://github.com/a-l-e-x-d-s-9/comfy-easy-grids"
+
+[tool.comfy]
+PublisherId = "alexds9"
+DisplayName = "AlexDS9 Easy Grids"

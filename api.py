@@ -4,7 +4,7 @@ import server
 from .nodes import reset_registry
 
 
-@server.PromptServer.instance.routes.post("/easygrids/reset/{node_id}")
+@server.PromptServer.instance.routes.post("/alexds9-easygrids/reset/{node_id}")
 async def ResetLoop(request):
     try:
         node_id = request.match_info["node_id"]
